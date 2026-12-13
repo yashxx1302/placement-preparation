@@ -1,0 +1,10 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+college = input("Enter your college name: ")
+course = input("Enter your course: ")
+
+print("\n--- Student Introduction ---")
+print(f"My name is {name}.")
+print(f"I am {age} years old.")
+print(f"I study at {college}.")
+print(f"I am pursuing {course}.")
